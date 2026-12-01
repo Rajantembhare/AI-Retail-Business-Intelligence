@@ -1,0 +1,21 @@
+country_id,country_name,currency,region,trade_status
+CTY001,India,INR,Asia,Domestic
+CTY002,USA,USD,North America,International
+CTY003,Germany,EUR,Europe,International
+CTY004,UK,GBP,Europe,International
+CTY005,UAE,AED,Asia,International
+CTY006,Japan,JPY,Asia,International
+CTY007,France,EUR,Europe,International
+CTY008,China,CNY,Asia,International
+CTY009,Canada,CAD,North America,International
+CTY010,Australia,AUD,Oceania,International
+CTY011,Singapore,SGD,Asia,International
+CTY012,Italy,EUR,Europe,International
+CTY013,Spain,EUR,Europe,International
+CTY014,Brazil,BRL,South America,International
+CTY015,South Korea,KRW,Asia,International
+CTY016,Netherlands,EUR,Europe,International
+CTY017,Saudi Arabia,SAR,Asia,International
+CTY018,Switzerland,CHF,Europe,International
+CTY019,Malaysia,MYR,Asia,International
+CTY020,Thailand,THB,Asia,International
