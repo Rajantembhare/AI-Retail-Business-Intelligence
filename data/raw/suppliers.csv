@@ -1,0 +1,31 @@
+supplier_id,supplier_name,country,supplier_type,rating,payment_terms
+SUP0001,Supplier_1,China,Domestic,3.1,Net 30
+SUP0002,Supplier_2,UAE,Domestic,3.4,Net 45
+SUP0003,Supplier_3,USA,International,3.6,Net 30
+SUP0004,Supplier_4,Germany,Domestic,3.6,Net 15
+SUP0005,Supplier_5,USA,International,4.0,Net 30
+SUP0006,Supplier_6,Germany,Domestic,4.9,Net 30
+SUP0007,Supplier_7,Germany,International,3.1,Net 30
+SUP0008,Supplier_8,USA,International,2.8,Net 30
+SUP0009,Supplier_9,Germany,Domestic,3.0,Net 45
+SUP0010,Supplier_10,Germany,International,4.7,Net 45
+SUP0011,Supplier_11,China,International,4.1,Advance
+SUP0012,Supplier_12,Japan,Domestic,3.2,Net 15
+SUP0013,Supplier_13,Japan,International,4.5,Net 30
+SUP0014,Supplier_14,UAE,International,4.7,Advance
+SUP0015,Supplier_15,UAE,International,4.6,Advance
+SUP0016,Supplier_16,China,Domestic,4.8,Advance
+SUP0017,Supplier_17,UAE,Domestic,3.1,Net 45
+SUP0018,Supplier_18,USA,International,4.4,Net 30
+SUP0019,Supplier_19,India,Domestic,3.7,Net 30
+SUP0020,Supplier_20,India,International,4.6,Net 15
+SUP0021,Supplier_21,India,International,4.3,Net 30
+SUP0022,Supplier_22,China,International,4.4,Net 30
+SUP0023,Supplier_23,China,International,4.1,Advance
+SUP0024,Supplier_24,Germany,International,2.9,Net 15
+SUP0025,Supplier_25,India,Domestic,3.9,Net 30
+SUP0026,Supplier_26,USA,International,5.0,Net 45
+SUP0027,Supplier_27,UAE,Domestic,4.8,Net 30
+SUP0028,Supplier_28,USA,Domestic,2.6,Advance
+SUP0029,Supplier_29,UAE,International,2.9,Net 45
+SUP0030,Supplier_30,India,International,2.8,Advance

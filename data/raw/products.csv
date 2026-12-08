@@ -1,0 +1,101 @@
+product_id,product_name,category,unit_cost_inr,selling_price_inr,reorder_level,origin_country,supplier_id
+PROD0001,Product_1,Electronics & Accessories,3273,1272,90,China,SUP0023
+PROD0002,Product_2,Household Products,1767,3425,44,India,SUP0026
+PROD0003,Product_3,Food & Agricultural Products,9929,13346,96,Japan,SUP0024
+PROD0004,Product_4,Electronics & Accessories,4214,1516,39,UAE,SUP0007
+PROD0005,Product_5,Household Products,3653,5899,17,India,SUP0005
+PROD0006,Product_6,Clothing & Textiles,7861,12537,31,USA,SUP0001
+PROD0007,Product_7,Clothing & Textiles,1100,7007,53,UAE,SUP0013
+PROD0008,Product_8,Electronics & Accessories,9142,6874,67,India,SUP0021
+PROD0009,Product_9,Electronics & Accessories,1488,3883,45,UAE,SUP0026
+PROD0010,Product_10,Food & Agricultural Products,5550,7427,78,UAE,SUP0018
+PROD0011,Product_11,Electronics & Accessories,3812,3473,86,UAE,SUP0013
+PROD0012,Product_12,Food & Agricultural Products,1467,7200,40,Japan,SUP0021
+PROD0013,Product_13,Food & Agricultural Products,8289,345,56,USA,SUP0021
+PROD0014,Product_14,Clothing & Textiles,9113,5210,64,Germany,SUP0018
+PROD0015,Product_15,Clothing & Textiles,554,3240,89,Germany,SUP0005
+PROD0016,Product_16,Household Products,9916,9854,71,India,SUP0013
+PROD0017,Product_17,Clothing & Textiles,2872,14777,39,UAE,SUP0004
+PROD0018,Product_18,Clothing & Textiles,3826,13068,64,India,SUP0017
+PROD0019,Product_19,Electronics & Accessories,7332,9976,25,Japan,SUP0003
+PROD0020,Product_20,Clothing & Textiles,4906,682,21,Japan,SUP0017
+PROD0021,Product_21,Household Products,2290,3379,26,China,SUP0028
+PROD0022,Product_22,Electronics & Accessories,9208,1449,25,Japan,SUP0011
+PROD0023,Product_23,Household Products,2975,13160,21,China,SUP0021
+PROD0024,Product_24,Clothing & Textiles,5692,830,17,USA,SUP0020
+PROD0025,Product_25,Household Products,1540,9053,93,India,SUP0023
+PROD0026,Product_26,Electronics & Accessories,9027,11895,12,USA,SUP0021
+PROD0027,Product_27,Food & Agricultural Products,6159,3052,25,Japan,SUP0026
+PROD0028,Product_28,Household Products,7110,10858,39,USA,SUP0030
+PROD0029,Product_29,Household Products,7217,1187,32,USA,SUP0004
+PROD0030,Product_30,Electronics & Accessories,9253,7822,14,USA,SUP0002
+PROD0031,Product_31,Electronics & Accessories,3089,7527,93,Japan,SUP0020
+PROD0032,Product_32,Household Products,9318,9938,74,UAE,SUP0016
+PROD0033,Product_33,Clothing & Textiles,6328,9041,39,USA,SUP0028
+PROD0034,Product_34,Household Products,6571,9360,30,China,SUP0018
+PROD0035,Product_35,Electronics & Accessories,2963,11029,93,Japan,SUP0008
+PROD0036,Product_36,Food & Agricultural Products,1277,1300,79,USA,SUP0003
+PROD0037,Product_37,Food & Agricultural Products,4860,6852,31,UAE,SUP0009
+PROD0038,Product_38,Clothing & Textiles,111,8832,91,Japan,SUP0029
+PROD0039,Product_39,Household Products,5352,7621,81,Germany,SUP0020
+PROD0040,Product_40,Food & Agricultural Products,4499,5216,41,UAE,SUP0029
+PROD0041,Product_41,Household Products,8334,969,42,China,SUP0006
+PROD0042,Product_42,Electronics & Accessories,9235,1543,25,USA,SUP0010
+PROD0043,Product_43,Food & Agricultural Products,5545,14314,85,Germany,SUP0021
+PROD0044,Product_44,Clothing & Textiles,6670,4558,47,Germany,SUP0010
+PROD0045,Product_45,Electronics & Accessories,9296,12121,23,Japan,SUP0013
+PROD0046,Product_46,Clothing & Textiles,8312,12298,45,Germany,SUP0017
+PROD0047,Product_47,Electronics & Accessories,506,9969,32,China,SUP0009
+PROD0048,Product_48,Food & Agricultural Products,9306,6980,75,China,SUP0017
+PROD0049,Product_49,Clothing & Textiles,4531,12400,94,India,SUP0024
+PROD0050,Product_50,Clothing & Textiles,5343,6802,11,China,SUP0009
+PROD0051,Product_51,Electronics & Accessories,6642,13486,100,UAE,SUP0009
+PROD0052,Product_52,Clothing & Textiles,7036,11743,82,Germany,SUP0001
+PROD0053,Product_53,Electronics & Accessories,9006,13187,74,China,SUP0002
+PROD0054,Product_54,Electronics & Accessories,4246,2549,84,Japan,SUP0028
+PROD0055,Product_55,Electronics & Accessories,240,11994,76,India,SUP0016
+PROD0056,Product_56,Electronics & Accessories,4982,5899,61,Germany,SUP0029
+PROD0057,Product_57,Food & Agricultural Products,6112,1441,71,India,SUP0001
+PROD0058,Product_58,Electronics & Accessories,1063,1325,32,Germany,SUP0010
+PROD0059,Product_59,Household Products,7251,10993,35,Japan,SUP0018
+PROD0060,Product_60,Clothing & Textiles,8664,14823,77,India,SUP0026
+PROD0061,Product_61,Household Products,3710,9582,91,USA,SUP0028
+PROD0062,Product_62,Food & Agricultural Products,9984,6964,64,UAE,SUP0008
+PROD0063,Product_63,Household Products,6994,5301,15,UAE,SUP0021
+PROD0064,Product_64,Clothing & Textiles,7411,12523,44,Germany,SUP0028
+PROD0065,Product_65,Household Products,205,13231,31,USA,SUP0011
+PROD0066,Product_66,Food & Agricultural Products,5639,14252,52,India,SUP0023
+PROD0067,Product_67,Electronics & Accessories,9973,12840,24,USA,SUP0002
+PROD0068,Product_68,Household Products,6887,8043,95,USA,SUP0008
+PROD0069,Product_69,Food & Agricultural Products,2237,14410,69,India,SUP0027
+PROD0070,Product_70,Food & Agricultural Products,4545,272,21,Japan,SUP0022
+PROD0071,Product_71,Clothing & Textiles,3630,5672,58,USA,SUP0008
+PROD0072,Product_72,Clothing & Textiles,1386,10306,51,USA,SUP0017
+PROD0073,Product_73,Household Products,7152,5389,47,Japan,SUP0015
+PROD0074,Product_74,Electronics & Accessories,3754,2672,91,USA,SUP0017
+PROD0075,Product_75,Food & Agricultural Products,7202,11438,54,USA,SUP0028
+PROD0076,Product_76,Household Products,2459,907,44,USA,SUP0023
+PROD0077,Product_77,Food & Agricultural Products,8205,2004,39,UAE,SUP0024
+PROD0078,Product_78,Food & Agricultural Products,8736,6904,97,China,SUP0013
+PROD0079,Product_79,Electronics & Accessories,6541,3913,39,Japan,SUP0019
+PROD0080,Product_80,Electronics & Accessories,5147,5251,87,USA,SUP0005
+PROD0081,Product_81,Household Products,8327,10956,15,UAE,SUP0012
+PROD0082,Product_82,Electronics & Accessories,5303,2675,76,Japan,SUP0001
+PROD0083,Product_83,Electronics & Accessories,9767,3810,89,Germany,SUP0023
+PROD0084,Product_84,Household Products,1898,4455,16,Germany,SUP0005
+PROD0085,Product_85,Electronics & Accessories,9700,14684,61,USA,SUP0008
+PROD0086,Product_86,Clothing & Textiles,5391,11215,23,UAE,SUP0013
+PROD0087,Product_87,Food & Agricultural Products,5595,7597,82,UAE,SUP0008
+PROD0088,Product_88,Food & Agricultural Products,10000,1935,24,Japan,SUP0025
+PROD0089,Product_89,Food & Agricultural Products,6384,9977,30,Japan,SUP0023
+PROD0090,Product_90,Food & Agricultural Products,7385,8458,44,UAE,SUP0011
+PROD0091,Product_91,Household Products,1400,11453,75,Japan,SUP0001
+PROD0092,Product_92,Food & Agricultural Products,6969,8179,100,UAE,SUP0013
+PROD0093,Product_93,Food & Agricultural Products,9535,2628,11,China,SUP0019
+PROD0094,Product_94,Food & Agricultural Products,3197,12545,44,UAE,SUP0024
+PROD0095,Product_95,Food & Agricultural Products,4716,7626,91,Germany,SUP0003
+PROD0096,Product_96,Clothing & Textiles,109,8733,87,Japan,SUP0024
+PROD0097,Product_97,Food & Agricultural Products,5852,5449,29,UAE,SUP0017
+PROD0098,Product_98,Clothing & Textiles,9952,11166,91,UAE,SUP0005
+PROD0099,Product_99,Household Products,6395,5491,19,Japan,SUP0020
+PROD0100,Product_100,Electronics & Accessories,4915,3017,34,China,SUP0021
